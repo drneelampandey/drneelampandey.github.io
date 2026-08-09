@@ -44,7 +44,7 @@ const Navigation = () => {
   return (
     <nav className={`navigation ${isOpen ? 'open' : ''}`}>
       <div className="nav-container">
-        <div className="nav-logo">Dr. Portfolio</div>
+        <div className="nav-logo">Dr. Neelam Pandey</div>
         <button 
           className="nav-toggle" 
           onClick={() => setIsOpen(!isOpen)}

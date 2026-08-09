@@ -1,6 +1,10 @@
+import { useState } from 'react';
 import { doctorData } from '../config/doctorData';
+import { FaChevronDown } from 'react-icons/fa';
 
 const AboutDoctor = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <section id="about" className="about-section">
       <div className="section-container">
@@ -8,12 +12,22 @@ const AboutDoctor = () => {
           <h2 className="section-title">{doctorData.name}</h2>
           <p className="doctor-degrees">{doctorData.degrees.join(', ')}</p>
         </div>
-        
+
+        <button
+          className={`collapsible-title about-toggle ${isOpen ? 'open' : ''}`}
+          onClick={() => setIsOpen(!isOpen)}
+          aria-expanded={isOpen}
+        >
+          <span>{isOpen ? 'Hide' : 'View'} full biography & credentials</span>
+          <FaChevronDown className={`collapsible-icon ${isOpen ? 'rotated' : ''}`} />
+        </button>
+
+        {isOpen && (
         <div className="about-content">
           <div className="biography">
             <p>{doctorData.biography}</p>
           </div>
-          
+
           <div className="about-details">
             {doctorData.education.length > 0 && (
               <div className="detail-section">
@@ -62,6 +76,7 @@ const AboutDoctor = () => {
             )}
           </div>
         </div>
+        )}
       </div>
     </section>
   );

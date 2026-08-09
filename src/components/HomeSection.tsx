@@ -30,13 +30,6 @@ const HomeSection = () => {
                 </div>
               </div>
               <div className="stat-item">
-                <span className="stat-icon">💬</span>
-                <div>
-                  <div className="stat-value">{doctorData.stats.googleReviews}+</div>
-                  <div className="stat-label">Reviews</div>
-                </div>
-              </div>
-              <div className="stat-item">
                 <span className="stat-icon">📅</span>
                 <div>
                   <div className="stat-value">{doctorData.stats.yearsOfExperience}+</div>
