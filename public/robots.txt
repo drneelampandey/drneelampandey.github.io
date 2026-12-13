@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drneelampandey.github.io/sitemap.xml

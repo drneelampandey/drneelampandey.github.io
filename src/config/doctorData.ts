@@ -66,6 +66,16 @@ export interface DoctorData {
     phone: string;
     email: string;
     address: string;
+    // Used for SEO structured data (see vite.config.ts)
+    seo: {
+      siteUrl: string;
+      streetAddress: string;
+      locality: string;
+      region: string;
+      postalCode: string;
+      latitude: number;
+      longitude: number;
+    };
     workingHours: {
       [key: string]: string; // e.g., "Monday": "10:30 AM - 2:00 PM, 4:00 PM - 9:00 PM"
     };
@@ -93,7 +103,7 @@ export interface DoctorData {
 export const doctorData: DoctorData = {
   name: "Dr. Neelam Pandey",
   degrees: ["BHMS"],
-  photo: "/doctor-photo.jpg",
+  photo: "/images/dr-neelam-pandey.jpg", // fallback + og:image; HomeSection serves resized webp variants
   
   biography: "With over 30 years of dedicated practice in homeopathy, Dr. Neelam Pandey has helped thousands of patients achieve better health through natural, holistic treatment approaches. Specializing in chronic conditions and preventive care, the doctor combines traditional homeopathic principles with modern medical understanding.",
   
@@ -248,6 +258,15 @@ export const doctorData: DoctorData = {
     phone: "+91 9869 414 304",
     email: "drnmpandey@gmail.com",
     address: "Row House C, Vasundhara CHS, Sector 8, Kharghar, Navi Mumbai",
+    seo: {
+      siteUrl: "https://drneelampandey.github.io",
+      streetAddress: "Row House C, Vasundhara CHS, Sector 8",
+      locality: "Kharghar",
+      region: "Maharashtra",
+      postalCode: "410210",
+      latitude: 19.0331124,
+      longitude: 73.0684381
+    },
     workingHours: {
       "Monday": "10:30 AM - 2:00 PM, 4:00 PM - 9:00 PM",
       "Tuesday": "10:30 AM - 2:00 PM, 4:00 PM - 9:00 PM",
