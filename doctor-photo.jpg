@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
-  <rect width="400" height="400" fill="#e0e0e0"/>
-  <circle cx="200" cy="120" r="60" fill="#999"/>
-  <ellipse cx="200" cy="280" rx="90" ry="100" fill="#999"/>
-  <text x="200" y="360" text-anchor="middle" font-size="24" fill="#666">Dr. Neelam Pandey</text>
-</svg>
