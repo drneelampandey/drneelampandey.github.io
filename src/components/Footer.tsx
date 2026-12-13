@@ -16,7 +16,7 @@ const Footer = () => {
             </div>
             <div className="footer-contact-item">
               <FaPhone className="footer-icon" />
-              <a href={`tel:${doctorData.contact.phone}`}>
+              <a href={`tel:${doctorData.contact.phoneE164}`}>
                 {doctorData.contact.phone}
               </a>
             </div>

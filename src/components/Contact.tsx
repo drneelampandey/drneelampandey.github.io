@@ -13,7 +13,7 @@ const Contact = () => {
               <FaPhone className="contact-icon" />
               <div>
                 <h3>Phone</h3>
-                <a href={`tel:${doctorData.contact.phone}`}>
+                <a href={`tel:${doctorData.contact.phoneE164}`}>
                   {doctorData.contact.phone}
                 </a>
               </div>

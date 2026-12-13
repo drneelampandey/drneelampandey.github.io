@@ -37,7 +37,7 @@ function buildJsonLd() {
     alternateName: doctorData.name,
     url: `${seo.siteUrl}/`,
     image: `${seo.siteUrl}${doctorData.photo}`,
-    telephone: contact.phone.replace(/\s/g, ''),
+    telephone: contact.phoneE164,
     medicalSpecialty: 'Homeopathy',
     description: `Homeopathic physician (${doctorData.degrees.join(', ')}) in ${seo.locality}, Navi Mumbai with over ${doctorData.stats.yearsOfExperience} years of experience.`,
     address: {

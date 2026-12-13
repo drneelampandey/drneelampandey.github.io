@@ -64,6 +64,7 @@ export interface DoctorData {
   // Contact Information
   contact: {
     phone: string;
+    phoneE164: string;
     email: string;
     address: string;
     // Used for SEO structured data (see vite.config.ts)
@@ -134,7 +135,7 @@ export const doctorData: DoctorData = {
   
   stats: {
     googleRating: 4.9,
-    googleReviews: 18,
+    googleReviews: 19,
     yearsOfExperience: 30,
     patientsTreated: 12000
   },
@@ -250,12 +251,13 @@ export const doctorData: DoctorData = {
     },
     {
       question: "Do I need to book an appointment?",
-      answer: "Yes, appointments are compulsory at our clinic. Please call us at +91 9869 414 304 to book your consultation slot. This helps us manage our time efficiently and ensure you receive the best care."
+      answer: "Yes, appointments are compulsory at our clinic. Please call us at 9869 414 304 to book your consultation slot. This helps us manage our time efficiently and ensure you receive the best care."
     }
   ],
   
   contact: {
-    phone: "+91 9869 414 304",
+    phone: "9869 414 304", // display format
+    phoneE164: "+919869414304", // tel: links and structured data
     email: "drnmpandey@gmail.com",
     address: "Row House C, Vasundhara CHS, Sector 8, Kharghar, Navi Mumbai",
     seo: {
